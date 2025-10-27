@@ -1,0 +1,10 @@
+[project]
+name = "desktopstatistics"
+version = "0.1.0"
+description = "An app that records the number of keyboard inputs and mouse movement distances"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pynput>=1.8.1",
+    "pystray>=0.19.5",
+]
